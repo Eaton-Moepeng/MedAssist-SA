@@ -2,16 +2,9 @@
 
 A South African healthcare companion app: emergency info, PMB eligibility guidance,
 symptom triage, ICD-10 lookup, medical history and medications — all running
-independently, no Base44 account or backend required.
+independently
 
-## Why this exists
 
-The original (`care-bridge-sa.base44.app`) is hosted on Base44, a platform that
-compiles its apps to a private bundle with no public source and no API for
-extracting code. I couldn't read or copy its actual implementation — what
-follows is a fresh build that reproduces its **feature set** (the eleven
-pages listed in its sitemap) as ordinary React, so you own the code and can
-run, host, or extend it anywhere.
 
 ## Stack
 
